@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="retrieval-modes-title retrieval-modes-desc" id="retrieval-modes-root">
+<title id="retrieval-modes-title">The router sends each question to the cheapest mode that can answer it</title>
+<desc id="retrieval-modes-desc">Router decision across three retrieval modes: one-shot Cypher for a named entity and clear relation, hybrid search then traversal for descriptive questions, and a hop-by-hop agent for connection or multi-condition questions, with one-shot falling back to the agent on zero rows; all three return rows and paths to the answer builder.</desc>
+<defs>
+      <style>#retrieval-modes-root { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #161f34; }
+      #retrieval-modes-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#retrieval-modes-root .diagram-container { overflow-x: visible; }
+}</style>
+  <marker id="retrieval-modes-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d73"/></marker>
+  <marker id="retrieval-modes-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#0066cc"/></marker>
+  <marker id="retrieval-modes-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#735a6c"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="52" fill="#4f5d73" font-size="8" font-weight="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">RETRIEVAL MODES · ROUTER DECISION</text>
+<text x="40" y="86" fill="#161f34" font-size="28" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-0.01em">The router sends each question to the cheapest mode that can answer it</text>
+<path d="M 192,360 H 240" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 384,342 H 424 Q 432,342 432,334 V 192 Q 432,184 440,184 H 552" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 384,360 H 552" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 384,378 H 424 Q 432,378 432,386 V 528 Q 432,536 440,536 H 552" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 832,200 H 864 Q 872,200 872,208 V 334 Q 872,342 880,342 H 912" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 832,360 H 912" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 832,520 H 864 Q 872,520 872,512 V 386 Q 872,378 880,378 H 912" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 1056,360 H 1096" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<path d="M 552,216 H 520 Q 512,216 512,224 V 352 a 8,8 0 0,0 0,16 V 496 Q 512,504 520,504 H 552" fill="none" stroke="#0066cc" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#retrieval-modes-arrow-accent)"/>
+<rect x="446" y="274" width="56" height="12" rx="2" fill="#ffffff"/>
+<text x="474" y="283" fill="#0066cc" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">ZERO ROWS</text>
+<rect x="48" y="324" width="144" height="72" rx="6" fill="#ffffff"/>
+<rect x="48" y="324" width="144" height="72" rx="6" fill="#4f5d73" stroke="#40668d" stroke-width="1" fill-opacity="0.10"/>
+<rect x="56" y="332" width="20" height="12" rx="2" fill="none" stroke="#40668d" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="66" y="341" fill="#40668d" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">IN</text>
+<text x="120" y="369.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Question</text>
+<text x="120" y="384.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">plain English</text>
+<rect x="240" y="324" width="144" height="72" rx="6" fill="#ffffff"/>
+<rect x="240" y="324" width="144" height="72" rx="6" fill="#0066cc" stroke="#0066cc" stroke-width="1" fill-opacity="0.08"/>
+<rect x="248" y="332" width="36" height="12" rx="2" fill="none" stroke="#0066cc" stroke-width="0.8" stroke-opacity="0.50"/>
+<text x="266" y="341" fill="#0066cc" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">ROUTE</text>
+<text x="312" y="369.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Router</text>
+<text x="312" y="384.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">picks a mode</text>
+<rect x="552" y="152" width="280" height="96" rx="6" fill="#ffffff"/>
+<rect x="552" y="152" width="280" height="96" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="560" y="160" width="40" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="580" y="169" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">MODE 1</text>
+<text x="692" y="203" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">One-shot Cypher</text>
+<text x="692" y="218" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">names an entity and a clear relation</text>
+<text x="692" y="231" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">~1-2 s · 1 LLM call</text>
+<rect x="552" y="312" width="280" height="96" rx="6" fill="#ffffff"/>
+<rect x="552" y="312" width="280" height="96" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="560" y="320" width="40" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="580" y="329" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">MODE 2</text>
+<text x="692" y="363" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Hybrid search, then traversal</text>
+<text x="692" y="378" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">describes, names nothing exact</text>
+<text x="692" y="391" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">~2-3 s</text>
+<rect x="552" y="472" width="280" height="96" rx="6" fill="#ffffff"/>
+<rect x="552" y="472" width="280" height="96" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="560" y="480" width="40" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="580" y="489" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">MODE 3</text>
+<text x="692" y="516.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Hop-by-hop agent</text>
+<text x="692" y="531.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">how are X and Y connected?</text>
+<text x="692" y="544.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">several conditions</text>
+<text x="692" y="557.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">~5-15 s · 3-8 LLM calls</text>
+<rect x="912" y="324" width="144" height="72" rx="6" fill="#ffffff"/>
+<rect x="912" y="324" width="144" height="72" rx="6" fill="#161f34" stroke="#4f5d73" stroke-width="1" fill-opacity="0.05"/>
+<rect x="920" y="332" width="32" height="12" rx="2" fill="none" stroke="#4f5d73" stroke-width="0.8" stroke-opacity="0.50"/>
+<text x="936" y="341" fill="#4f5d73" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">DATA</text>
+<text x="984" y="369.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Rows + paths</text>
+<text x="984" y="384.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">from the graph</text>
+<rect x="1096" y="324" width="144" height="72" rx="6" fill="#ffffff"/>
+<rect x="1096" y="324" width="144" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="1104" y="332" width="40" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="1124" y="341" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">ANSWER</text>
+<text x="1168" y="369.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Answer builder</text>
+<text x="1168" y="384.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">cited answer</text>
+<text x="552" y="604" fill="#4f5d73" font-size="14" font-style="italic" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" text-anchor="start">Cheapest first: a one-shot query that still returns zero rows</text>
+<text x="552" y="622" fill="#4f5d73" font-size="14" font-style="italic" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" text-anchor="start">after repair hands the question to the agent.</text>
+<line x1="40" y1="648" x2="1240" y2="648" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.10"/>
+<text x="40" y="670" fill="#4f5d73" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">LEGEND</text>
+<rect x="120" y="662" width="14" height="10" rx="2" fill="#0066cc" stroke="#0066cc" stroke-width="1" fill-opacity="0.08"/>
+<text x="140" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Focal: router</text>
+<rect x="238.3" y="662" width="14" height="10" rx="2" fill="#4f5d73" stroke="#40668d" stroke-width="1" fill-opacity="0.10"/>
+<text x="258.3" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Question</text>
+<rect x="331.1" y="662" width="14" height="10" rx="2" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<text x="351.1" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Retrieval mode or step</text>
+<rect x="495.3" y="662" width="14" height="10" rx="2" fill="#161f34" stroke="#4f5d73" stroke-width="1" fill-opacity="0.05"/>
+<text x="515.3" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Graph results</text>
+<line x1="613.5999999999999" y1="667" x2="641.5999999999999" y2="667" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#retrieval-modes-arrow)"/>
+<text x="649.5999999999999" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Request flow</text>
+<line x1="742.8" y1="667" x2="770.8" y2="667" stroke="#0066cc" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#retrieval-modes-arrow-accent)"/>
+<text x="778.8" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Fallback</text>
+      </svg>

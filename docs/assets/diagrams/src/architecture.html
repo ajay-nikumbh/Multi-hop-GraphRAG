@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Built once offline, answered online through a router</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: #ffffff;
+      color: #161f34;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1280px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="architecture-title architecture-desc">
+<title id="architecture-title">Built once offline, answered online through a router</title>
+<desc id="architecture-desc">Architecture of the system: an offline pipeline cleans, loads, embeds and indexes PrimeKG into a Neo4j 5.26 graph once, and online a Streamlit chat sends each question through FastAPI to a router, retrievers that read the graph over Bolt, and an answer builder that returns a cited answer with its path.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d73"/></marker>
+  <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#0066cc"/></marker>
+  <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#735a6c"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="52" fill="#4f5d73" font-size="8" font-weight="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">ARCHITECTURE · MULTI-HOP GRAPHRAG</text>
+<text x="40" y="86" fill="#161f34" font-size="28" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-0.01em">Built once offline, answered online through a router</text>
+<rect x="72" y="136" width="1136" height="136" rx="8" fill="rgba(22,31,52,0.02)" stroke="rgba(22,31,52,0.10)" stroke-width="0.8"/>
+<rect x="88" y="140" width="116" height="12" rx="2" fill="#ffffff"/>
+<text x="146" y="149" fill="#40668d" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.14em">OFFLINE · RUNS ONCE</text>
+<rect x="72" y="448" width="1136" height="168" rx="8" fill="rgba(22,31,52,0.02)" stroke="rgba(22,31,52,0.10)" stroke-width="0.8"/>
+<rect x="88" y="452" width="124" height="12" rx="2" fill="#ffffff"/>
+<text x="150" y="461" fill="#40668d" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.14em">ONLINE · PER QUESTION</text>
+<path d="M 276,204 H 324" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 276,516 H 324" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 504,204 H 552" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 504,516 H 552" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 732,204 H 780" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 732,516 H 780" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 960,204 H 1008" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 960,516 H 1008" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 1098,240 V 344 Q 1098,352 1090,352 H 960" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 870,480 V 388" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 1098,552 V 576 Q 1098,584 1090,584 H 194 Q 186,584 186,576 V 552" fill="none" stroke="#4f5d73" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="1106" y="290" width="68" height="12" rx="2" fill="#ffffff"/>
+<text x="1140" y="299" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">WRITES ONCE</text>
+<rect x="878" y="414" width="80" height="12" rx="2" fill="#ffffff"/>
+<text x="918" y="423" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">CYPHER · BOLT</text>
+<rect x="600" y="564" width="80" height="12" rx="2" fill="#ffffff"/>
+<text x="640" y="573" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">ANSWER + PATH</text>
+<rect x="96" y="168" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="96" y="168" width="180" height="72" rx="6" fill="rgba(22,31,52,0.03)" stroke="rgba(22,31,52,0.30)" stroke-width="1"/>
+<rect x="104" y="176" width="40" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.22)" stroke-width="0.8"/>
+<text x="124" y="185" fill="#4f5d73" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">SOURCE</text>
+<text x="186" y="213.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">PrimeKG files</text>
+<text x="186" y="228.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">kg.csv + text descriptions</text>
+<rect x="324" y="168" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="324" y="168" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="332" y="176" width="20" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="342" y="185" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">01</text>
+<text x="414" y="207" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Clean</text>
+<text x="414" y="222" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">keep 9 relation types</text>
+<text x="414" y="235" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">drop mirrored edges</text>
+<rect x="552" y="168" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="552" y="168" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="560" y="176" width="20" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="570" y="185" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">02</text>
+<text x="642" y="207" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Load</text>
+<text x="642" y="222" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">constraints, nodes, edges</text>
+<text x="642" y="235" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">batches of 10,000</text>
+<rect x="780" y="168" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="780" y="168" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="788" y="176" width="20" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="798" y="185" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">03</text>
+<text x="870" y="207" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Embed</text>
+<text x="870" y="222" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">name + description</text>
+<text x="870" y="235" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">bge-base · 768 dims</text>
+<rect x="1008" y="168" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="1008" y="168" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="1016" y="176" width="20" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="1026" y="185" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">04</text>
+<text x="1098" y="213.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Indexes</text>
+<text x="1098" y="228.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">vector + full-text</text>
+<rect x="780" y="316" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="780" y="316" width="180" height="72" rx="6" fill="rgba(0,102,204,0.08)" stroke="#0066cc" stroke-width="1"/>
+<rect x="788" y="324" width="36" height="12" rx="2" fill="none" stroke="rgba(0,102,204,0.50)" stroke-width="0.8"/>
+<text x="806" y="333" fill="#0066cc" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">GRAPH</text>
+<text x="870" y="361.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Neo4j 5.26 graph</text>
+<text x="870" y="376.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">read-only sessions online</text>
+<rect x="96" y="480" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="96" y="480" width="180" height="72" rx="6" fill="rgba(79,93,115,0.10)" stroke="#40668d" stroke-width="1"/>
+<rect x="104" y="488" width="20" height="12" rx="2" fill="none" stroke="rgba(64,102,141,0.40)" stroke-width="0.8"/>
+<text x="114" y="497" fill="#40668d" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">UI</text>
+<text x="186" y="525.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Chat UI</text>
+<text x="186" y="540.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">Streamlit</text>
+<rect x="324" y="480" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="324" y="480" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="332" y="488" width="24" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="344" y="497" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">API</text>
+<text x="414" y="525.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">FastAPI</text>
+<text x="414" y="540.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">POST /ask</text>
+<rect x="552" y="480" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="552" y="480" width="180" height="72" rx="6" fill="rgba(0,102,204,0.08)" stroke="#0066cc" stroke-width="1"/>
+<rect x="560" y="488" width="36" height="12" rx="2" fill="none" stroke="rgba(0,102,204,0.50)" stroke-width="0.8"/>
+<text x="578" y="497" fill="#0066cc" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">ROUTE</text>
+<text x="642" y="525.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Router</text>
+<text x="642" y="540.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">picks a mode</text>
+<rect x="780" y="480" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="780" y="480" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="788" y="488" width="52" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="814" y="497" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">RETRIEVE</text>
+<text x="870" y="519" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Retrievers</text>
+<text x="870" y="534" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">one-shot · hybrid · agent</text>
+<text x="870" y="547" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">validate + retry</text>
+<rect x="1008" y="480" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="1008" y="480" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="1016" y="488" width="40" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="1036" y="497" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">ANSWER</text>
+<text x="1098" y="519" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Answer builder</text>
+<text x="1098" y="534" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">rows in, cited answer out</text>
+<text x="1098" y="547" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">grounding check</text>
+<text x="96" y="336" fill="#4f5d73" font-size="14" font-style="italic" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" text-anchor="start">Read-only is enforced in code:</text>
+<text x="96" y="354" fill="#4f5d73" font-size="14" font-style="italic" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" text-anchor="start">read-mode sessions, EXPLAIN checks</text>
+<text x="96" y="372" fill="#4f5d73" font-size="14" font-style="italic" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" text-anchor="start">and banned write keywords.</text>
+<line x1="40" y1="648" x2="1240" y2="648" stroke="rgba(22,31,52,0.10)" stroke-width="0.8"/>
+<text x="40" y="670" fill="#4f5d73" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">LEGEND</text>
+<rect x="120" y="662" width="14" height="10" rx="2" fill="rgba(0,102,204,0.08)" stroke="#0066cc" stroke-width="1"/>
+<text x="140" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Focal: graph and router</text>
+<rect x="289.3" y="662" width="14" height="10" rx="2" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<text x="309.3" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Step or service</text>
+<rect x="417.8" y="662" width="14" height="10" rx="2" fill="rgba(22,31,52,0.03)" stroke="rgba(22,31,52,0.30)" stroke-width="1"/>
+<text x="437.8" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Source files</text>
+<rect x="531.0" y="662" width="14" height="10" rx="2" fill="rgba(79,93,115,0.10)" stroke="#40668d" stroke-width="1"/>
+<text x="551.0" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">User interface</text>
+<line x1="654.4" y1="667" x2="682.4" y2="667" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="690.4" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Data or request flow</text>
+<line x1="824.4" y1="667" x2="852.4" y2="667" stroke="#4f5d73" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<text x="860.4" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Answer returned</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

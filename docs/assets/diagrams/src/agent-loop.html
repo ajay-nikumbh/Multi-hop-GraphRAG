@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The agent expands, prunes and decides, one hop at a time</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: #ffffff;
+      color: #161f34;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1280px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="agent-loop-title agent-loop-desc">
+<title id="agent-loop-title">The agent expands, prunes and decides, one hop at a time</title>
+<desc id="agent-loop-desc">State machine of the hop-by-hop agent: resolved entities form the first frontier, EXPAND walks one hop, PRUNE keeps the best 10 to 20 candidates, and DECIDE either loops back while evidence is short and hops are under four, or finishes when the evidence answers the question or the hop limit is reached, returning evidence and paths.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d73"/></marker>
+  <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#0066cc"/></marker>
+  <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#735a6c"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="52" fill="#4f5d73" font-size="8" font-weight="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">STATE MACHINE · HOP-BY-HOP AGENT</text>
+<text x="40" y="86" fill="#161f34" font-size="28" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-0.01em">The agent expands, prunes and decides, one hop at a time</text>
+<path d="M 94,348 H 224" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 464,348 H 544" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 784,348 H 864" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 984,300 V 228 Q 984,220 976,220 H 352 Q 344,220 344,228 V 300" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 944,396 V 496" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M 1024,396 V 496" fill="none" stroke="#4f5d73" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<path d="M 1104,532 H 1160" fill="none" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="117" y="328" width="84" height="12" rx="2" fill="#ffffff"/>
+<text x="159" y="337" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">FIRST FRONTIER</text>
+<rect x="472" y="328" width="64" height="12" rx="2" fill="#ffffff"/>
+<text x="504" y="337" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">CANDIDATES</text>
+<rect x="622" y="188" width="84" height="24" rx="2" fill="#ffffff"/>
+<text x="664" y="197" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">NOT ENOUGH YET</text>
+<text x="664" y="209" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">[HOPS &lt; MAX 4]</text>
+<rect x="882" y="440" width="52" height="12" rx="2" fill="#ffffff"/>
+<text x="908" y="449" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">ANSWERED</text>
+<rect x="1032" y="440" width="76" height="12" rx="2" fill="#ffffff"/>
+<text x="1070" y="449" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">MAX HOPS (4)</text>
+<circle cx="88" cy="348" r="6" fill="#161f34"/>
+<text x="159" y="370" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">resolved entities</text>
+<circle cx="1168" cy="532" r="8" fill="#ffffff" stroke="#161f34" stroke-width="1.2"/>
+<circle cx="1168" cy="532" r="5" fill="#161f34"/>
+<rect x="224" y="300" width="240" height="96" rx="8" fill="#ffffff"/>
+<rect x="224" y="300" width="240" height="96" rx="8" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="232" y="308" width="20" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="242" y="317" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">01</text>
+<text x="344" y="351" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">EXPAND</text>
+<text x="344" y="366" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">one hop along chosen relation types</text>
+<text x="344" y="379" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">skip visited · row cap</text>
+<rect x="544" y="300" width="240" height="96" rx="8" fill="#ffffff"/>
+<rect x="544" y="300" width="240" height="96" rx="8" fill="rgba(0,102,204,0.08)" stroke="#0066cc" stroke-width="1"/>
+<rect x="552" y="308" width="20" height="12" rx="2" fill="none" stroke="rgba(0,102,204,0.50)" stroke-width="0.8"/>
+<text x="562" y="317" fill="#0066cc" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">02</text>
+<text x="664" y="344.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">PRUNE</text>
+<text x="664" y="359.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">keep the best 10-20</text>
+<text x="664" y="372.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">question similarity</text>
+<text x="664" y="385.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">+ multi-path bonus · model tie-break</text>
+<rect x="864" y="300" width="240" height="96" rx="8" fill="#ffffff"/>
+<rect x="864" y="300" width="240" height="96" rx="8" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="872" y="308" width="20" height="12" rx="2" fill="none" stroke="rgba(22,31,52,0.40)" stroke-width="0.8"/>
+<text x="882" y="317" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">03</text>
+<text x="984" y="357.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">DECIDE</text>
+<text x="984" y="372.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">does the evidence answer it?</text>
+<rect x="864" y="496" width="240" height="72" rx="8" fill="#ffffff"/>
+<rect x="864" y="496" width="240" height="72" rx="8" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<text x="984" y="529.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Done</text>
+<text x="984" y="544.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">returns evidence + paths walked</text>
+<text x="224" y="476" fill="#4f5d73" font-size="14" font-style="italic" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" text-anchor="start">Pruning keeps the frontier small,</text>
+<text x="224" y="494" fill="#4f5d73" font-size="14" font-style="italic" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" text-anchor="start">so each extra hop stays cheap.</text>
+<line x1="40" y1="648" x2="1240" y2="648" stroke="rgba(22,31,52,0.10)" stroke-width="0.8"/>
+<text x="40" y="670" fill="#4f5d73" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">LEGEND</text>
+<circle cx="127" cy="667" r="5" fill="#161f34"/>
+<text x="140" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Start</text>
+<rect x="197.5" y="662" width="14" height="10" rx="2" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<text x="217.5" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">State</text>
+<rect x="275.0" y="662" width="14" height="10" rx="2" fill="rgba(0,102,204,0.08)" stroke="#0066cc" stroke-width="1"/>
+<text x="295.0" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Focal: prune</text>
+<circle cx="395.2" cy="667" r="7" fill="none" stroke="#161f34" stroke-width="1.2"/><circle cx="395.2" cy="667" r="4" fill="#161f34"/>
+<text x="408.2" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">End</text>
+<line x1="455.5" y1="667" x2="483.5" y2="667" stroke="#4f5d73" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="491.5" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Transition</text>
+<line x1="574.5" y1="667" x2="602.5" y2="667" stroke="#4f5d73" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<text x="610.5" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Forced stop at the hop limit</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

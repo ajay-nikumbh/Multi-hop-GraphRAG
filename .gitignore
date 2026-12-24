@@ -2,10 +2,15 @@
 .env
 
 # Downloaded and cleaned datasets: gigabytes, and re-created by the ingest code
-data/
+# The folder itself is kept, through an empty .gitkeep file, so it exists
+# on a fresh checkout
+data/*
+!data/.gitkeep
 
 # Neo4j's database files from the Docker volume: large, and rebuilt from data/
-neo4j/
+# The folder itself is kept, through an empty .gitkeep file, as the mount point
+neo4j/*
+!neo4j/.gitkeep
 
 # Python's compiled bytecode, re-created automatically on every run
 __pycache__/

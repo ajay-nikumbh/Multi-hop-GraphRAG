@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="graph-model-title graph-model-desc" id="graph-model-root">
+<title id="graph-model-title">Gene and pathway nodes bridge a disease to a drug</title>
+<desc id="graph-model-desc">Graph model with five node labels, Disease, Gene, Drug, Pathway and Phenotype, joined by nine relationship types: Disease associated with Gene, Drug targets Gene, Drug indication, contraindication and off-label use for Disease, Drug side effect and Disease phenotype links to Phenotype, Gene in Pathway, and Gene interacts with Gene.</desc>
+<defs>
+      <style>#graph-model-root { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #161f34; }
+      #graph-model-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#graph-model-root .diagram-container { overflow-x: visible; }
+}</style>
+  <marker id="graph-model-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d73"/></marker>
+  <marker id="graph-model-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#0066cc"/></marker>
+  <marker id="graph-model-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#735a6c"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="52" fill="#4f5d73" font-size="8" font-weight="500" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">DATA MODEL · PRIMEKG IN NEO4J</text>
+<text x="40" y="86" fill="#161f34" font-size="28" font-weight="700" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-0.01em">Gene and pathway nodes bridge a disease to a drug</text>
+<path d="M 210,340 V 152 Q 210,144 218,144 H 584" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<path d="M 696,144 H 1062 Q 1070,144 1070,152 V 340" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<path d="M 640,340 V 276" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<path d="M 300,376 H 550" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<path d="M 730,376 H 980" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<path d="M 610,412 V 432 Q 610,440 618,440 H 662 Q 670,440 670,432 V 412" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<path d="M 210,412 V 528 Q 210,536 218,536 H 550" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<path d="M 1070,412 V 528 Q 1070,536 1062,536 H 730" fill="none" stroke="#4f5d73" stroke-width="1.2"/>
+<rect x="648" y="302" width="64" height="12" rx="2" fill="#ffffff"/>
+<text x="680" y="311" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">IN_PATHWAY</text>
+<rect x="379" y="356" width="92" height="12" rx="2" fill="#ffffff"/>
+<text x="425" y="365" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">ASSOCIATED_WITH</text>
+<rect x="835" y="356" width="40" height="12" rx="2" fill="#ffffff"/>
+<text x="855" y="365" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">TARGET</text>
+<rect x="598" y="448" width="84" height="12" rx="2" fill="#ffffff"/>
+<text x="640" y="457" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">INTERACTS_WITH</text>
+<rect x="344" y="516" width="80" height="12" rx="2" fill="#ffffff"/>
+<text x="384" y="525" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">HAS_PHENOTYPE</text>
+<rect x="862" y="516" width="68" height="12" rx="2" fill="#ffffff"/>
+<text x="896" y="525" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">SIDE_EFFECT</text>
+<rect x="584" y="116" width="112" height="56" rx="4" fill="#ffffff"/>
+<rect x="584" y="116" width="112" height="56" rx="4" fill="#161f34" stroke="#161f34" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.20"/>
+<text x="640" y="135" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">INDICATION</text>
+<text x="640" y="147" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">CONTRAINDICATION</text>
+<text x="640" y="159" fill="#40668d" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">OFF_LABEL_USE</text>
+<rect x="120" y="340" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="120" y="340" width="180" height="72" rx="6" fill="#0066cc" stroke="#0066cc" stroke-width="1" fill-opacity="0.08"/>
+<rect x="128" y="348" width="32" height="12" rx="2" fill="none" stroke="#0066cc" stroke-width="0.8" stroke-opacity="0.50"/>
+<text x="144" y="357" fill="#0066cc" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">NODE</text>
+<text x="210" y="385.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Disease</text>
+<text x="210" y="400.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">:Disease:Entity</text>
+<rect x="980" y="340" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="980" y="340" width="180" height="72" rx="6" fill="#0066cc" stroke="#0066cc" stroke-width="1" fill-opacity="0.08"/>
+<rect x="988" y="348" width="32" height="12" rx="2" fill="none" stroke="#0066cc" stroke-width="0.8" stroke-opacity="0.50"/>
+<text x="1004" y="357" fill="#0066cc" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">NODE</text>
+<text x="1070" y="385.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Drug</text>
+<text x="1070" y="400.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">:Drug:Entity</text>
+<rect x="550" y="340" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="550" y="340" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="558" y="348" width="32" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="574" y="357" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">NODE</text>
+<text x="640" y="385.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Gene</text>
+<text x="640" y="400.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">:Gene:Entity</text>
+<rect x="550" y="204" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="550" y="204" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="558" y="212" width="32" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="574" y="221" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">NODE</text>
+<text x="640" y="249.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Pathway</text>
+<text x="640" y="264.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">:Pathway:Entity</text>
+<rect x="550" y="500" width="180" height="72" rx="6" fill="#ffffff"/>
+<rect x="550" y="500" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<rect x="558" y="508" width="32" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="574" y="517" fill="#161f34" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">NODE</text>
+<text x="640" y="545.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Phenotype</text>
+<text x="640" y="560.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">:Phenotype:Entity</text>
+<text x="40" y="604" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Every node also carries the Entity label, so one vector index and one full-text index cover the whole graph.</text>
+<text x="40" y="620" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Shared properties: id, name, source, description, embedding. Each relationship is stored once and matched without direction; the three Drug-Disease types share one line.</text>
+<line x1="40" y1="648" x2="1240" y2="648" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.10"/>
+<text x="40" y="670" fill="#4f5d73" font-size="8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.18em">LEGEND</text>
+<rect x="120" y="662" width="14" height="10" rx="2" fill="#0066cc" stroke="#0066cc" stroke-width="1" fill-opacity="0.08"/>
+<text x="140" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Focal: Disease and Drug</text>
+<rect x="289.3" y="662" width="14" height="10" rx="2" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
+<text x="309.3" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Node label</text>
+<line x1="392.3" y1="667" x2="420.3" y2="667" stroke="#4f5d73" stroke-width="1.2"/>
+<text x="428.3" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Relationship, no direction</text>
+<rect x="592.9" y="662" width="14" height="10" rx="2" fill="#161f34" stroke="#161f34" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.20"/>
+<text x="612.9" y="670" fill="#4f5d73" font-size="8.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Three types on one line</text>
+      </svg>
