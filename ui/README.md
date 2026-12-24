@@ -11,7 +11,7 @@
 <p align="center"><a href="../README.md">Home</a> | <a href="../docs/README.md">Documentation index</a></p>
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="30%">Part of the screen</th><th width="62%">What it shows</th></tr></thead>
+<thead><tr><th width="8%"><img src="../docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="30%"><img src="../docs/assets/spacer.svg" width="3000" height="1" alt=""><br>Part of the screen</th><th width="62%"><img src="../docs/assets/spacer.svg" width="6200" height="1" alt=""><br>What it shows</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Answer</b></td><td>The written answer, built only from the rows the graph returned</td></tr>
 <tr><td align="center">02</td><td><b>Path picture</b></td><td>The nodes and relationships walked, coloured by node type</td></tr>

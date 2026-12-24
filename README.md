@@ -16,7 +16,7 @@
 ## Contents
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="38%">Section</th><th width="54%">Subtopics</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="38%"><img src="docs/assets/spacer.svg" width="3800" height="1" alt=""><br>Section</th><th width="54%"><img src="docs/assets/spacer.svg" width="5400" height="1" alt=""><br>Subtopics</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><a href="#about"><b>About</b></a></td><td>-</td></tr>
 <tr><td align="center">02</td><td><a href="#how-it-works"><b>How It Works</b></a></td><td>-</td></tr>
@@ -39,7 +39,7 @@ needs all of them joined: disease, then genes, then drugs that target those gene
 This project loads **PrimeKG**, a knowledge graph of about **129,000 biomedical entities** and **4 million relationships**, into **Neo4j**. A user asks in plain English. The system finds the right starting entity, walks the graph across several hops, answers **only from what the graph returned**, and shows the path as proof. Accuracy is measured on the **STaRK-Prime** benchmark.
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="17%">Capability</th><th width="42%">How it is done</th><th width="33%">Why it matters</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="17%"><img src="docs/assets/spacer.svg" width="1700" height="1" alt=""><br>Capability</th><th width="42%"><img src="docs/assets/spacer.svg" width="4200" height="1" alt=""><br>How it is done</th><th width="33%"><img src="docs/assets/spacer.svg" width="3300" height="1" alt=""><br>Why it matters</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Multi-hop questions (1 to 4 hops)</b></td><td>Cypher queries over a Neo4j graph</td><td>The linking gene is found even when the question never names it</td></tr>
 <tr><td align="center">02</td><td><b>Exact "not" conditions and counts</b></td><td>Graph filters and aggregation</td><td>Text similarity cannot express "everything except these"</td></tr>
@@ -58,7 +58,7 @@ This project loads **PrimeKG**, a knowledge graph of about **129,000 biomedical 
 </p>
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="9%">Half</th><th width="18%">When it runs</th><th width="47%">Steps</th><th width="18%">Writes to the graph</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="9%"><img src="docs/assets/spacer.svg" width="900" height="1" alt=""><br>Half</th><th width="18%"><img src="docs/assets/spacer.svg" width="1800" height="1" alt=""><br>When it runs</th><th width="47%"><img src="docs/assets/spacer.svg" width="4700" height="1" alt=""><br>Steps</th><th width="18%"><img src="docs/assets/spacer.svg" width="1800" height="1" alt=""><br>Writes to the graph</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Offline</b></td><td>Once, about 3 hours</td><td>Download, clean, load nodes and relationships, embed, build indexes</td><td align="center">Yes</td></tr>
 <tr><td align="center">02</td><td><b>Online</b></td><td>Every question, target under 6 s</td><td>Route, resolve entity, retrieve, write answer, grounding check, show answer and path</td><td align="center">No</td></tr>
@@ -68,7 +68,7 @@ This project loads **PrimeKG**, a knowledge graph of about **129,000 biomedical 
 ## Technology Stack
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="13%">Layer</th><th width="29%">Technology</th><th width="50%">Role</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="13%"><img src="docs/assets/spacer.svg" width="1300" height="1" alt=""><br>Layer</th><th width="29%"><img src="docs/assets/spacer.svg" width="2900" height="1" alt=""><br>Technology</th><th width="50%"><img src="docs/assets/spacer.svg" width="5000" height="1" alt=""><br>Role</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Graph database</b></td><td>Neo4j 5.26 Community, in Docker</td><td>Stores the graph, the vector index and the full-text index</td></tr>
 <tr><td align="center">02</td><td><b>Retrieval</b></td><td>neo4j-graphrag, LangGraph</td><td>Retrievers, the repair loop, the agent and the router</td></tr>
@@ -88,7 +88,7 @@ Exact Python versions are pinned in [`requirements.txt`](requirements.txt).
 ### Prerequisites
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="23%">Requirement</th><th width="48%">Version</th><th width="21%">Check</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="23%"><img src="docs/assets/spacer.svg" width="2300" height="1" alt=""><br>Requirement</th><th width="48%"><img src="docs/assets/spacer.svg" width="4800" height="1" alt=""><br>Version</th><th width="21%"><img src="docs/assets/spacer.svg" width="2100" height="1" alt=""><br>Check</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Python</b></td><td>3.11</td><td><code>python3.11 --version</code></td></tr>
 <tr><td align="center">02</td><td><b>uv</b></td><td>Any recent release</td><td><code>uv --version</code></td></tr>
@@ -102,7 +102,7 @@ Exact Python versions are pinned in [`requirements.txt`](requirements.txt).
 ### Set Up
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="20%">Step</th><th width="63%">Command</th><th width="9%">Time</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="20%"><img src="docs/assets/spacer.svg" width="2000" height="1" alt=""><br>Step</th><th width="63%"><img src="docs/assets/spacer.svg" width="6300" height="1" alt=""><br>Command</th><th width="9%"><img src="docs/assets/spacer.svg" width="900" height="1" alt=""><br>Time</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Clone the repository</b></td><td><code>git clone https://github.com/ajay-nikumbh/Multi-hop-GraphRAG.git &amp;&amp; cd Multi-hop-GraphRAG</code></td><td>Seconds</td></tr>
 <tr><td align="center">02</td><td><b>Install Python 3.11</b></td><td><code>uv python install 3.11</code></td><td>About 1 min</td></tr>
@@ -118,7 +118,7 @@ Exact Python versions are pinned in [`requirements.txt`](requirements.txt).
 > These steps become available as each part is built. See the build progress table below.
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="27%">Step</th><th width="48%">Command</th><th width="17%">Time</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="27%"><img src="docs/assets/spacer.svg" width="2700" height="1" alt=""><br>Step</th><th width="48%"><img src="docs/assets/spacer.svg" width="4800" height="1" alt=""><br>Command</th><th width="17%"><img src="docs/assets/spacer.svg" width="1700" height="1" alt=""><br>Time</th></tr></thead>
 <tbody>
 <tr><td align="center">06</td><td><b>Start Neo4j</b></td><td><code>docker compose up -d</code></td><td>About 1 min</td></tr>
 <tr><td align="center">07</td><td><b>Download the data</b></td><td><code>python -m app.ingest.download</code></td><td>10 to 20 min</td></tr>
@@ -134,7 +134,7 @@ Exact Python versions are pinned in [`requirements.txt`](requirements.txt).
 </table>
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="18%">Service</th><th width="37%">Address</th><th width="37%">Purpose</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="18%"><img src="docs/assets/spacer.svg" width="1800" height="1" alt=""><br>Service</th><th width="37%"><img src="docs/assets/spacer.svg" width="3700" height="1" alt=""><br>Address</th><th width="37%"><img src="docs/assets/spacer.svg" width="3700" height="1" alt=""><br>Purpose</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Neo4j Browser</b></td><td><code>http://localhost:7474</code></td><td>Inspect the graph and run Cypher by hand</td></tr>
 <tr><td align="center">02</td><td><b>API documentation</b></td><td><code>http://localhost:8000/docs</code></td><td>Try every endpoint interactively</td></tr>
@@ -145,7 +145,7 @@ Exact Python versions are pinned in [`requirements.txt`](requirements.txt).
 ## Documentation
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="27%">Document</th><th width="12%">Group</th><th width="53%">What you will find</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="27%"><img src="docs/assets/spacer.svg" width="2700" height="1" alt=""><br>Document</th><th width="12%"><img src="docs/assets/spacer.svg" width="1200" height="1" alt=""><br>Group</th><th width="53%"><img src="docs/assets/spacer.svg" width="5300" height="1" alt=""><br>What you will find</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><a href="docs/README.md">Documentation index</a></td><td>Index</td><td>Every document, in reading order</td></tr>
 <tr><td align="center">02</td><td><a href="docs/02.%20Project%20Documentation/01.%20Overview.md">02.01 Overview</a></td><td>Project</td><td>The problem, users, key ideas, scope</td></tr>
@@ -165,7 +165,7 @@ Exact Python versions are pinned in [`requirements.txt`](requirements.txt).
 ## Build Progress
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="22%">Phase</th><th width="58%">Scope</th><th width="12%">Status</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="22%"><img src="docs/assets/spacer.svg" width="2200" height="1" alt=""><br>Phase</th><th width="58%"><img src="docs/assets/spacer.svg" width="5800" height="1" alt=""><br>Scope</th><th width="12%"><img src="docs/assets/spacer.svg" width="1200" height="1" alt=""><br>Status</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><b>Foundation</b></td><td>Documentation, decision log, project skeleton, pinned dependencies</td><td align="center">Done</td></tr>
 <tr><td align="center">02</td><td><b>Configuration</b></td><td>Settings, logging, Neo4j in Docker, database client</td><td align="center">Next</td></tr>
@@ -182,7 +182,7 @@ Exact Python versions are pinned in [`requirements.txt`](requirements.txt).
 ## Datasets and Licences
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="33%">Dataset</th><th width="43%">Use</th><th width="16%">Licence</th></tr></thead>
+<thead><tr><th width="8%"><img src="docs/assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="33%"><img src="docs/assets/spacer.svg" width="3300" height="1" alt=""><br>Dataset</th><th width="43%"><img src="docs/assets/spacer.svg" width="4300" height="1" alt=""><br>Use</th><th width="16%"><img src="docs/assets/spacer.svg" width="1600" height="1" alt=""><br>Licence</th></tr></thead>
 <tbody>
 <tr><td align="center">01</td><td><a href="https://github.com/mims-harvard/PrimeKG">PrimeKG</a> (Harvard)</td><td>The knowledge graph</td><td>MIT</td></tr>
 <tr><td align="center">02</td><td><a href="https://github.com/snap-stanford/stark">STaRK-Prime</a> (Stanford)</td><td>Benchmark questions and answers</td><td>MIT</td></tr>

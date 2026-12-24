@@ -15,7 +15,7 @@
 Written during the build, one step at a time.
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="16%">Document</th><th width="76%">What it covers</th></tr></thead>
+<thead><tr><th width="8%"><img src="assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="16%"><img src="assets/spacer.svg" width="1600" height="1" alt=""><br>Document</th><th width="76%"><img src="assets/spacer.svg" width="7600" height="1" alt=""><br>What it covers</th></tr></thead>
 <tbody>
 <tr><td align="center">01.01</td><td><a href="01.%20Decisions%20and%20Explanation/01.%20EXPLANATION.md">Explanation</a></td><td>How the system works, one numbered section per build step, in plain language</td></tr>
 <tr><td align="center">01.02</td><td><a href="01.%20Decisions%20and%20Explanation/02.%20DECISIONS.md">Decision Log</a></td><td>Every real choice, numbered, with options, reasoning and consequences</td></tr>
@@ -27,7 +27,7 @@ Written during the build, one step at a time.
 The finished design, for anyone reading or reviewing the project. New readers should start with the Overview.
 
 <table width="100%">
-<thead><tr><th width="8%">Sr No</th><th width="18%">Document</th><th width="74%">What it covers</th></tr></thead>
+<thead><tr><th width="8%"><img src="assets/spacer.svg" width="800" height="1" alt=""><br>Sr No</th><th width="18%"><img src="assets/spacer.svg" width="1800" height="1" alt=""><br>Document</th><th width="74%"><img src="assets/spacer.svg" width="7400" height="1" alt=""><br>What it covers</th></tr></thead>
 <tbody>
 <tr><td align="center">02.01</td><td><a href="02.%20Project%20Documentation/01.%20Overview.md">Overview</a></td><td>The problem, the users, key ideas, why plain RAG is not enough, scope</td></tr>
 <tr><td align="center">02.02</td><td><a href="02.%20Project%20Documentation/02.%20Architecture.md">Architecture</a></td><td>Offline and online halves, components, technology stack, code layers, read-only rule</td></tr>
