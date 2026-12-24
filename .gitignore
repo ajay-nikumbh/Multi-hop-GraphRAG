@@ -1,0 +1,21 @@
+# Real secrets live here, so it must never be committed
+.env
+
+# Downloaded and cleaned datasets: gigabytes, and re-created by the ingest code
+data/
+
+# Neo4j's database files from the Docker volume: large, and rebuilt from data/
+neo4j/
+
+# Python's compiled bytecode, re-created automatically on every run
+__pycache__/
+*.pyc
+
+# The local Python 3.11 environment, re-created from requirements.txt
+.venv/
+
+# Pytest's cache of the last run, local to each machine
+.pytest_cache/
+
+# macOS folder metadata, which has nothing to do with the project
+.DS_Store

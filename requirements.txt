@@ -1,0 +1,62 @@
+# Python packages for the whole project, for Python 3.11 (see D-002).
+# Versions checked on PyPI on 2026-12-24 and resolved together with
+# uv pip compile for Python 3.11 on macOS arm64 (see D-005 to D-009).
+# Only the packages the code imports directly are listed here; their own
+# dependencies are chosen by the installer.
+
+# The official Neo4j driver: how Python talks to the graph database.
+# Version 6 is required by neo4j-graphrag below (it needs neo4j>=6.3.1,<7).
+neo4j==6.4.1
+
+# Ready-made graph retrievers from Neo4j, used as a baseline and for the
+# hybrid search mode.
+neo4j-graphrag==1.24.0
+
+# The web framework that serves the API.
+fastapi==0.168.4
+
+# The server process that runs the FastAPI application.
+uvicorn==0.58.0
+
+# Data models with type checking, used for API requests and responses.
+pydantic==2.14.4
+
+# Reads settings from environment variables and the .env file into pydantic.
+pydantic-settings==2.16.4
+
+# Tables in memory, used to explore and clean the large PrimeKG edge file.
+pandas==3.1.2
+
+# Progress bars for the long download, load and embedding steps.
+tqdm==4.70.2
+
+# Plain HTTP downloads of the raw dataset files.
+requests==2.34.2
+
+# Runs the local embedding model (BAAI/bge-base-en-v1.5).
+sentence-transformers==6.3.0
+
+# The numeric library underneath the embedding model.
+# 2.16.0 ships macOS wheels only for macOS 14 or later (see D-006).
+torch==2.16.0
+
+# The state-machine library used for the hop-by-hop agent and the router.
+langgraph==1.3.6
+
+# The STaRK benchmark loader: questions, answer keys and official splits.
+# It pulls in many heavy research packages of its own (see D-007).
+stark-qa==1.1.0
+
+# The chat interface.
+streamlit==1.69.0
+
+# The test runner.
+pytest==9.2.0
+
+# HTTP client used by FastAPI's test client to call the API in tests.
+httpx==0.29.0
+
+# Not pinned yet, on purpose:
+# - The LLM provider's client package, until the provider is chosen (D-008).
+# - The graph-picture library for the interface, pyvis or streamlit-agraph,
+#   until the interface is built (D-009).

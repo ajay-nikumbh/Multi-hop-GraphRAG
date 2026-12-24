@@ -1,0 +1,10 @@
+# The local services the system needs, started with: docker compose up -d
+#
+# This will define one Neo4j 5.26 service with the browser port (7474), the
+# driver port (7687), larger memory settings for loading millions of rows, and
+# a local volume so the data survives a container restart.
+#
+# It is its own file so that the database is started the same way on every
+# machine with one command, instead of a long docker run line.
+#
+# Filled in by prompt 4.
