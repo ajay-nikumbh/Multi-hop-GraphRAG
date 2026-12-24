@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="architecture-title architecture-desc" id="architecture-root">
 <title id="architecture-title">Built once offline, answered online through a router</title>
-<desc id="architecture-desc">Architecture of the system: an offline pipeline cleans, loads, embeds and indexes PrimeKG into a Neo4j 5.26 graph once, and online a Streamlit chat sends each question through FastAPI to a router, retrievers that read the graph over Bolt, and an answer builder that returns a cited answer with its path.</desc>
+<desc id="architecture-desc">Architecture of the system: an offline pipeline cleans, loads, embeds and indexes PrimeKG into a Neo4j 5.26 graph once, and online a React chat app sends each question through FastAPI to a router, retrievers that read the graph over Bolt, and an answer builder that returns a cited answer with its path.</desc>
 <defs>
       <style>#architecture-root { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #161f34; }
       #architecture-root .diagram-container { width: 100%; overflow-x: auto; }
@@ -82,7 +82,7 @@
 <rect x="104" y="488" width="20" height="12" rx="2" fill="none" stroke="#40668d" stroke-width="0.8" stroke-opacity="0.40"/>
 <text x="114" y="497" fill="#40668d" font-size="7" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.08em">UI</text>
 <text x="186" y="525.5" fill="#161f34" font-size="12" font-weight="600" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Chat UI</text>
-<text x="186" y="540.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">Streamlit</text>
+<text x="186" y="540.5" fill="#4f5d73" font-size="9" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">React app</text>
 <rect x="324" y="480" width="180" height="72" rx="6" fill="#ffffff"/>
 <rect x="324" y="480" width="180" height="72" rx="6" fill="#ffffff" stroke="#161f34" stroke-width="1"/>
 <rect x="332" y="488" width="24" height="12" rx="2" fill="none" stroke="#161f34" stroke-width="0.8" stroke-opacity="0.40"/>

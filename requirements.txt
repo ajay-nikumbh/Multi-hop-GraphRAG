@@ -47,9 +47,6 @@ langgraph==1.3.6
 # It pulls in many heavy research packages of its own (see D-007).
 stark-qa==1.1.0
 
-# The chat interface.
-streamlit==1.69.0
-
 # The test runner.
 pytest==9.2.0
 
@@ -58,5 +55,5 @@ httpx==0.29.0
 
 # Not pinned yet, on purpose:
 # - The LLM provider's client package, until the provider is chosen (D-008).
-# - The graph-picture library for the interface, pyvis or streamlit-agraph,
-#   until the interface is built (D-009).
+# - The interface is a separate React (JavaScript) project in ui/, with its
+#   own package.json, so it adds nothing here (D-014).

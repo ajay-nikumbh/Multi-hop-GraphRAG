@@ -1,33 +1,44 @@
+<div align="center">
+
 # Documentation
 
-Two sets of documents.
+<img src="https://img.shields.io/badge/Documents-11-6366F1?style=for-the-badge" alt="documents"/> <img src="https://img.shields.io/badge/Diagrams-6-FF3670?style=for-the-badge" alt="diagrams"/>
 
-- **Decisions and explanation** are written during the build. They record how each part works, in the order it was built, and why each choice was made.
-- **Project documentation** describes what the system is and how it works, for anyone reading or reviewing the project. New readers should start here, with the Overview.
+**Two numbered folders: the build record, and the project documentation.**
 
----
+</div>
 
-## 01. Decisions and explanation
+<p align="center"><a href="../README.md">Home</a> | <a href="02.%20Project%20Documentation/01.%20Overview.md">Start: 02.01 Overview</a></p>
 
-| # | Document | What it covers |
-|:---:|---|---|
-| 01 | [Explanation](01.%20Decisions%20and%20Explanation/01.%20EXPLANATION.md) | How the system works, one numbered section per build step, in plain language |
-| 02 | [Decisions](01.%20Decisions%20and%20Explanation/02.%20DECISIONS.md) | Every real choice, numbered, with options, reasoning and consequences |
+## 01. Decisions and Explanation
 
-## 02. Project documentation
+Written during the build, one step at a time.
 
-| # | Document | What it covers |
-|:---:|---|---|
-| 01 | [Overview](02.%20Project%20Documentation/01.%20Overview.md) | The problem, the users, key ideas, why plain RAG is not enough, scope |
-| 02 | [Architecture](02.%20Project%20Documentation/02.%20Architecture.md) | Offline and online halves, components, technology stack, code layers, read-only rule |
-| 03 | [End-to-End Flow](02.%20Project%20Documentation/03.%20End-to-End%20Flow.md) | One question from start to cited answer, the repair loop, a worked example |
-| 04 | [Data and Graph Model](02.%20Project%20Documentation/04.%20Data%20and%20Graph%20Model.md) | PrimeKG and STaRK-Prime, labels, properties, relationships, build steps |
-| 05 | [Retrieval Modes](02.%20Project%20Documentation/05.%20Retrieval%20Modes.md) | One-shot Cypher, hybrid search, the hop-by-hop agent, the router |
-| 06 | [Answer Generation and Safety](02.%20Project%20Documentation/06.%20Answer%20Generation%20and%20Safety.md) | Answer rules, grounding check, safety measures |
-| 07 | [Evaluation](02.%20Project%20Documentation/07.%20Evaluation.md) | Metrics, systems compared, published baselines, test-split rule |
-| 08 | [API Reference](02.%20Project%20Documentation/08.%20API%20Reference.md) | Endpoints, request and response fields, status codes |
-| 09 | [Risks and Roadmap](02.%20Project%20Documentation/09.%20Risks%20and%20Roadmap.md) | Risks, build plan, design questions, sources |
+<table width="100%">
+<thead><tr><th width="8%">Sr No</th><th width="16%">Document</th><th width="76%">What it covers</th></tr></thead>
+<tbody>
+<tr><td align="center">01.01</td><td><a href="01.%20Decisions%20and%20Explanation/01.%20EXPLANATION.md">Explanation</a></td><td>How the system works, one numbered section per build step, in plain language</td></tr>
+<tr><td align="center">01.02</td><td><a href="01.%20Decisions%20and%20Explanation/02.%20DECISIONS.md">Decision Log</a></td><td>Every real choice, numbered, with options, reasoning and consequences</td></tr>
+</tbody>
+</table>
 
----
+## 02. Project Documentation
 
-[← Back to the project README](../README.md)
+The finished design, for anyone reading or reviewing the project. New readers should start with the Overview.
+
+<table width="100%">
+<thead><tr><th width="8%">Sr No</th><th width="18%">Document</th><th width="74%">What it covers</th></tr></thead>
+<tbody>
+<tr><td align="center">02.01</td><td><a href="02.%20Project%20Documentation/01.%20Overview.md">Overview</a></td><td>The problem, the users, key ideas, why plain RAG is not enough, scope</td></tr>
+<tr><td align="center">02.02</td><td><a href="02.%20Project%20Documentation/02.%20Architecture.md">Architecture</a></td><td>Offline and online halves, components, technology stack, code layers, read-only rule</td></tr>
+<tr><td align="center">02.03</td><td><a href="02.%20Project%20Documentation/03.%20End-to-End%20Flow.md">End-to-End Flow</a></td><td>One question from start to cited answer, the repair loop, a worked example</td></tr>
+<tr><td align="center">02.04</td><td><a href="02.%20Project%20Documentation/04.%20Data%20and%20Graph%20Model.md">Data and Graph Model</a></td><td>PrimeKG and STaRK-Prime, labels, properties, relationships, build steps</td></tr>
+<tr><td align="center">02.05</td><td><a href="02.%20Project%20Documentation/05.%20Retrieval%20Modes.md">Retrieval Modes</a></td><td>One-shot Cypher, hybrid search, the hop-by-hop agent, the router</td></tr>
+<tr><td align="center">02.06</td><td><a href="02.%20Project%20Documentation/06.%20Answer%20Generation%20and%20Safety.md">Answer Generation and Safety</a></td><td>Answer rules, grounding check, safety measures</td></tr>
+<tr><td align="center">02.07</td><td><a href="02.%20Project%20Documentation/07.%20Evaluation.md">Evaluation</a></td><td>Metrics, systems compared, published baselines, test-split rule</td></tr>
+<tr><td align="center">02.08</td><td><a href="02.%20Project%20Documentation/08.%20API%20Reference.md">API Reference</a></td><td>Endpoints, request and response fields, status codes</td></tr>
+<tr><td align="center">02.09</td><td><a href="02.%20Project%20Documentation/09.%20Risks%20and%20Roadmap.md">Risks and Roadmap</a></td><td>Risks, build plan, design questions, sources</td></tr>
+</tbody>
+</table>
+
+<p align="center"><a href="../README.md">Home</a> | <a href="02.%20Project%20Documentation/01.%20Overview.md">Start: 02.01 Overview</a></p>
